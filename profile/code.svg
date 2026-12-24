@@ -15,8 +15,8 @@
   <g class="l" style="animation-delay:.3s"><text x="28" y="75"><tspan class="k">class</tspan> <tspan class="f">Snega</tspan>:</text></g>
   <g class="l" style="animation-delay:.9s"><text x="64" y="105">role = <tspan class="s">"AI/ML Engineer"</tspan></text></g>
   <g class="l" style="animation-delay:1.5s"><text x="64" y="135">loves = [<tspan class="s">"coding"</tspan>, <tspan class="s">"AI agents"</tspan>, <tspan class="s">"GenAI"</tspan>]</text></g>
-  <g class="l" style="animation-delay:2.1s"><text x="64" y="165">freelance = <tspan class="k">True</tspan></text></g>
+  <g class="l" style="animation-delay:2.1s"><text x="64" y="165">builds = [<tspan class="s">"LLM apps"</tspan>, <tspan class="s">"RAG systems"</tspan>, <tspan class="s">"ML models"</tspan>]</text></g>
   <g class="l" style="animation-delay:2.7s"><text x="64" y="205"><tspan class="k">def</tspan> <tspan class="f">every_day</tspan>(self):</text></g>
-  <g class="l" style="animation-delay:3.3s"><text x="100" y="235"><tspan class="k">return</tspan> <tspan class="s">"code, break it, fix it, repeat"</tspan></text></g>
+  <g class="l" style="animation-delay:3.3s"><text x="100" y="235"><tspan class="k">return</tspan> <tspan class="s">"build, test, improve, repeat"</tspan></text></g>
   <g class="l" style="animation-delay:3.9s"><rect x="28" y="252" width="10" height="19" class="cur"/></g>
 </svg>
